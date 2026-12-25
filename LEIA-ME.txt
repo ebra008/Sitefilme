@@ -1,0 +1,1 @@
+TONY STARK — CINEMATIC ARCHIVE\n\nEnvie index.html, style.css e script.js para a raiz do repositório. Crie a pasta assets e coloque nela background-hooded.webp e iron-man-reveal.webp. Abra com Live Server ou publique no GitHub Pages. A primeira imagem é o fundo; a segunda é revelada ao mover o mouse ou o dedo. A barra inferior percorre os filmes com aparições de Tony Stark.\n
